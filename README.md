@@ -1,16 +1,103 @@
-# React + Vite
+📦 ShopCart Pro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web de carrito de compras desarrollada con React que consume una API pública para gestionar productos utilizando operaciones CRUD (GET, POST, DELETE).
 
-Currently, two official plugins are available:
+Proyecto enfocado en práctica de arquitectura en React, manejo de estado global y experiencia de usuario moderna.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🚀 Demo
 
-## React Compiler
+(Agrega aquí el link cuando lo subas a Vercel o Netlify)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+https://tu-demo-aqui.com
 
-## Expanding the ESLint configuration
+🛠️ Tecnologías utilizadas
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+⚛️ React
+
+🧠 Context API
+
+🪝 Custom Hook (useFetch)
+
+🎨 CSS moderno
+
+🌗 Dark Mode con persistencia (localStorage)
+
+🌐 Fake Store API
+
+📌 Funcionalidades
+
+✅ Obtener productos desde API (GET)
+
+➕ Agregar productos al carrito
+
+❌ Eliminar productos del carrito (DELETE)
+
+🧮 Contador dinámico de productos
+
+🌗 Modo oscuro con persistencia
+
+✨ Animaciones al agregar productos
+
+📱 Diseño responsive
+
+
+🎯 Conceptos aplicados
+
+Manejo de estado global con Context API
+
+Separación de responsabilidades por componentes
+
+Custom Hooks para reutilización de lógica
+
+Persistencia de preferencias del usuario
+
+Microinteracciones para mejorar UX
+
+Buenas prácticas de organización de proyecto
+
+📦 Instalación
+# Clonar repositorio
+git clone https://github.com/tu-usuario/shopcart-pro.git
+
+# Entrar en carpeta
+cd shopcart-pro
+
+# Instalar dependencias
+npm install
+
+# Ejecutar proyecto
+npm run dev
+
+🌐 API utilizada
+
+Se utilizó la API pública:
+
+👉 https://fakestoreapi.com/
+
+Para simular un entorno real de tienda online.
+
+📸 Capturas
+
+(Aquí puedes agregar screenshots de tu app)
+
+![Home](./screenshots/home.png)
+![Dark Mode](./screenshots/darkmode.png)
+
+📈 Lo que aprendí
+
+Construir una aplicación React estructurada desde cero
+
+Implementar un sistema de carrito con estado global
+
+Consumir APIs REST
+
+Crear hooks personalizados
+
+Mejorar experiencia de usuario con animaciones y feedback visual
+
+Implementar modo oscuro persistente
+
+👨‍💻 Autor
+
+Desarrollado por Tomas Antonio Cartaya Lyon
+(Agrega tu LinkedIn o Portafolio aquí)
