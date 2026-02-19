@@ -1,42 +1,27 @@
 import "./ProductList.css";
+import useFetch from "../../hooks/useFetch";
 import ProductCard from "../ProductCard/ProductCard";
 function ProductList() {
-  const products = [
-    {
-      id: 1,
-      title: "Laptop Pro X",
-      price: 1299,
-      image: "https://via.placeholder.com/300",
-    },
-    {
-      id: 2,
-      title: "Smartwatch Z",
-      price: 299,
-      image: "https://via.placeholder.com/300",
-    },
-    {
-      id: 3,
-      title: "Wireless Headphones",
-      price: 199,
-      image: "https://via.placeholder.com/300",
-    },
-    {
-      id: 4,
-      title: "Gaming Mouse",
-      price: 89,
-      image: "https://via.placeholder.com/300",
-    },
-  ];
+  const {
+    data: products,
+    loading,
+    error,
+  } = useFetch("https://fakestoreapi.com/products");
+
+  if (loading) {
+    return <h2 style={{ padding: "2rem" }}>Loading products...</h2>;
+  }
+
+  if (error) {
+    return <h2 style={{ padding: "2rem" }}>Error: {error}</h2>;
+  }
 
   return (
-    <>
-      <section className="product-list">
-        {products &&
-          products.map(product => (
-            <ProductCard key={product.id} product={product} />
-          ))}
-      </section>
-    </>
+    <section className="product-list">
+      {products.map((product) => (
+        <ProductCard key={product.id} product={product} />
+      ))}
+    </section>
   );
 }
 
